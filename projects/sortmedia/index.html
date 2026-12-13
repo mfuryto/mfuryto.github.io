@@ -26,12 +26,39 @@
 <main id="content"><div class="wrap">
 <nav class="crumb" aria-label="Breadcrumb"><a href="/#projects">Projects</a> / <span aria-current="page">Sortmedia</span></nav>
 <section class="detail"><div><p class="mono eyebrow">Media automation</p><h1>Sortmedia</h1><h2>Safe local photo and video organization</h2><p class="lead">Sort a Linux media library with metadata-aware rules, companion-file handling, duplicate detection and hash-verified undo.</p>
-<div class="buttons"><a href="https://github.com/mfuryto/sortmedia/releases/latest" class="button primary">Latest release</a><a href="https://github.com/mfuryto/sortmedia" class="button">Source on GitHub</a></div></div><div class="card-visual" style="--tone:#e8e5c9"><figure class="terminal"><figcaption>Sortmedia workflow</figcaption><pre><span>›</span> Preview the directory-local plan
+<p class="product-audience"><strong>Designed for</strong> Photographers, home archivists and Linux users managing local media libraries.</p>
+<div class="buttons"><a href="https://github.com/mfuryto/sortmedia/releases/latest" class="button primary">Latest release</a><a href="https://github.com/mfuryto/sortmedia" class="button">Source on GitHub</a><a href="#scenarios" class="button">See use cases</a></div></div><div class="card-visual" style="--tone:#e8e5c9"><figure class="terminal"><figcaption>Sortmedia workflow</figcaption><pre><span>›</span> Preview the directory-local plan
 <span>›</span> Organize by capture metadata
 <span>›</span> Keep RAW, JPEG and sidecars together
 <span>›</span> Inspect history and undo if needed</pre></figure></div></section>
-<div class="detail-main"><section aria-labelledby="capabilities"><h2 id="capabilities">What you can do</h2><div class="features"><article><h3>Keep related files together</h3><p>Sort from capture metadata while preserving RAW and JPEG pairs, Live Photo companions and sidecar files. Embedded metadata stays intact.</p></article><article><h3>Preview before moving anything</h3><p>A directory-local .sortmedia.toml gives each library its own rules. Preview is the default, and existing files are protected from overwrite.</p></article><article><h3>Recover changes and find duplicates</h3><p>Use exact SHA-256 matches or optional perceptual image fingerprints. Run history supports hash-verified undo, and recoverable trash helps with cleanup.</p></article></div></section>
+</div>
+<section class="product-scenarios" id="scenarios" aria-labelledby="scenario-heading" style="--product-accent:#f4db8b;--product-ink:#473618">
+  <div class="wrap product-grid">
+    <div class="product-summary">
+      <p class="mono eyebrow">Illustrative scenarios</p>
+      <h2 id="scenario-heading">See Sortmedia in use</h2>
+      <p>Walk through three situations where a filesystem-based media organizer can keep archives predictable and recoverable.</p>
+      <ol class="product-stages" aria-label="Typical workflow"><li>Preview the plan</li><li>Organize locally</li><li>Review or undo</li></ol>
+      <div class="product-snippet"><h3>Preview the current directory</h3><p><code>sortmedia</code></p></div>
+    </div>
+    <div class="scenario-list"><details open>
+  <summary>Organize photos from several cameras</summary>
+  <div class="scenario-body"><p>A trip folder contains JPEGs and RAW files whose file modification dates have changed.</p><ol><li>Set directory-local rules for the library.</li><li>Preview sorting based on capture metadata.</li><li>Check that RAW and JPEG companions share a destination and base filename.</li></ol><p><strong>What you get</strong> The proposed layout reflects when the media was captured and keeps companion files together.</p></div>
+</details><details>
+  <summary>Tidy a library with Live Photos</summary>
+  <div class="scenario-body"><p>An archive has image and video companions mixed with ordinary videos.</p><ol><li>Review how the job identifies Live Photo companions.</li><li>Choose whether to keep, leave or move the companions to recoverable trash.</li><li>Check the proposed result for a representative folder.</li></ol><p><strong>What you get</strong> You can review the effect of the cleanup on a small sample first.</p></div>
+</details><details>
+  <summary>Find duplicates after combining archives</summary>
+  <div class="scenario-body"><p>Two backup disks contain identical images under different filenames.</p><ol><li>Start with exact SHA-256 matches.</li><li>Use optional perceptual matching for visually similar photos.</li><li>Review run history and available undo after applying a sort.</li></ol><p><strong>What you get</strong> Exact duplicates and possible lookalikes can be assessed separately.</p></div>
+</details></div>
+  </div>
+</section>
+<div class="wrap"><div class="detail-main"><section aria-labelledby="capabilities"><h2 id="capabilities">What you can do</h2><div class="features"><article><h3>Keep related files together</h3><p>Sort from capture metadata while preserving RAW and JPEG pairs, Live Photo companions and sidecar files. Embedded metadata stays intact.</p></article><article><h3>Preview before moving anything</h3><p>A directory-local .sortmedia.toml gives each library its own rules. Preview is the default, and existing files are protected from overwrite.</p></article><article><h3>Recover changes and find duplicates</h3><p>Use exact SHA-256 matches or optional perceptual image fingerprints. Run history supports hash-verified undo, and recoverable trash helps with cleanup.</p></article></div></section>
 <aside class="resources" aria-labelledby="resources"><h3 id="resources">Documentation &amp; releases</h3><ul><li><a href="https://github.com/mfuryto/sortmedia#quick-start">Follow the Sortmedia quick start</a></li><li><a href="https://github.com/mfuryto/sortmedia#configuration">Read about directory-local configuration</a></li><li><a href="https://github.com/mfuryto/sortmedia/blob/main/examples/.sortmedia.toml">View the sample .sortmedia.toml</a></li><li><a href="https://github.com/mfuryto/sortmedia#distribution-packages">See distribution package instructions</a></li><li><a href="https://github.com/mfuryto/sortmedia/releases">All releases</a></li></ul></aside></div>
+<section id="get-started" class="product-start" aria-labelledby="start-heading">
+  <div><h2 id="start-heading">Get started with Sortmedia</h2><p>Download a release, create a directory-local configuration and try the default preview on a small test folder. Compare the planned destinations before applying changes.</p></div>
+  <a class="button primary" href="https://github.com/mfuryto/sortmedia#quick-start">Follow the quick start</a>
+</section>
 </div>
 <section class="section about"><div class="wrap"><h2>More projects</h2><div class="other"><a href="/projects/fylkren/" class="button">Fylkren</a><a href="/projects/userdock/" class="button">UserDock</a><a href="/projects/faultlens/" class="button">FaultLens</a><a href="/projects/serverupdateops/" class="button">ServerUpdateOps</a></div></div></section></main>
 <footer class="footer"><div class="wrap"><span>mfuryto · Independent software development</span><a href="https://github.com/mfuryto">GitHub profile</a></div></footer>
