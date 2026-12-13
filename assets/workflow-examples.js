@@ -1,4 +1,4 @@
-const demos = {
+const workflows = {
   sortmedia: {
     prompt: "Choose a library and preview its organization plan.",
     columns: ["File", "Capture information", "Planned destination"],
@@ -106,7 +106,7 @@ const demos = {
   serverupdateops: {
     prompt: "Choose a host workload and follow the change from assessment to verification.",
     columns: ["Target", "Installed or observed", "Candidate or check"],
-    actions: ["Run sample assessment", "Review update plan", "Apply in demo", "Verify installed state"],
+    actions: ["Run sample assessment", "Review update plan", "Apply example update", "Verify installed state"],
     initial: "The sample host is registered. Start with a read-only assessment.",
     cases: {
       "Debian APT security update": {
@@ -144,9 +144,9 @@ const demos = {
   },
 };
 
-const section = document.querySelector("[data-demo]");
+const section = document.querySelector("[data-workflow]");
 if (section) {
-  const demo = demos[section.dataset.demo];
+  const workflow = workflows[section.dataset.workflow];
   const select = section.querySelector("select");
   const table = section.querySelector("table");
   const caption = table.querySelector("caption");
@@ -167,20 +167,20 @@ if (section) {
   }
 
   function render() {
-    const scenario = demo.cases[select.value];
-    const rows = demo.rowsAt ? demo.rowsAt(scenario.rows, stage) : scenario.rows;
+    const scenario = workflow.cases[select.value];
+    const rows = workflow.rowsAt ? workflow.rowsAt(scenario.rows, stage) : scenario.rows;
     body.replaceChildren();
-    rows.forEach((row) => appendRow(body, demo.rowAt ? demo.rowAt(row, stage) : row));
-    caption.textContent = demo.caption ? demo.caption(stage) : select.value;
-    status.textContent = stage ? scenario.outcomes[stage - 1] : demo.initial;
-    next.disabled = stage === demo.actions.length;
-    next.textContent = demo.actions[stage] || "Workflow complete";
+    rows.forEach((row) => appendRow(body, workflow.rowAt ? workflow.rowAt(row, stage) : row));
+    caption.textContent = workflow.caption ? workflow.caption(stage) : select.value;
+    status.textContent = stage ? scenario.outcomes[stage - 1] : workflow.initial;
+    next.disabled = stage === workflow.actions.length;
+    next.textContent = workflow.actions[stage] || "Workflow complete";
     reset.disabled = stage === 0;
   }
 
-  section.querySelector("[data-prompt]").textContent = demo.prompt;
-  Object.keys(demo.cases).forEach((name) => select.add(new Option(name, name)));
-  appendRow(table.querySelector("thead"), demo.columns, true);
+  section.querySelector("[data-prompt]").textContent = workflow.prompt;
+  Object.keys(workflow.cases).forEach((name) => select.add(new Option(name, name)));
+  appendRow(table.querySelector("thead"), workflow.columns, true);
   select.addEventListener("change", () => {
     stage = 0;
     render();
