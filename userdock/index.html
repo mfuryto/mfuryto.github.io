@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>UserDock | Keyboard-first Linux user and group management | mfuryto</title>
+<meta name="description" content="Create and manage local Linux accounts and groups in a terminal interface, with script-friendly access checks and optional Samba administration.">
+<link rel="canonical" href="https://mfuryto.github.io/userdock/">
+<meta property="og:site_name" content="mfuryto">
+<meta property="og:type" content="website">
+<meta property="og:title" content="UserDock | Keyboard-first Linux user and group management | mfuryto">
+<meta property="og:description" content="Create and manage local Linux accounts and groups in a terminal interface, with script-friendly access checks and optional Samba administration.">
+<meta property="og:url" content="https://mfuryto.github.io/userdock/">
+
+<meta name="twitter:card" content="summary">
+<link rel="stylesheet" href="/assets/site.css">
+<link rel="icon" href="/assets/icon.svg" type="image/svg+xml">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "SoftwareSourceCode", "name": "UserDock", "description": "Create and manage local Linux accounts and groups in a terminal interface, with script-friendly access checks and optional Samba administration.", "url": "https://mfuryto.github.io/userdock/", "codeRepository": "https://github.com/mfuryto/userdock", "author": {"@id": "https://mfuryto.github.io/#person"}, "applicationCategory": "Linux administration"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Projects", "item": "https://mfuryto.github.io/#projects"}, {"@type": "ListItem", "position": 2, "name": "UserDock", "item": "https://mfuryto.github.io/userdock/"}]}]}</script>
+<script src="/assets/demos.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#content">Skip to content</a>
+<header class="header"><div class="wrap">
+<a class="brand" href="/"><span class="mark" aria-hidden="true">&gt;_</span>mfuryto</a>
+<nav class="nav" aria-label="Main navigation"><a href="/#projects">Projects</a><a href="/#about" class="about-link">About</a><a href="https://github.com/mfuryto">GitHub</a></nav>
+</div></header>
+<main id="content"><div class="wrap">
+<nav class="crumb" aria-label="Breadcrumb"><a href="/#projects">Projects</a> / <span aria-current="page">UserDock</span></nav>
+<section class="detail"><div><p class="mono eyebrow">Linux administration</p><h1>UserDock</h1><h2>Keyboard-first Linux user and group management</h2><p class="lead">Create and manage local Linux accounts and groups in a terminal interface, with script-friendly access checks and optional Samba administration.</p>
+<p class="product-audience"><strong>Designed for</strong> Linux administrators managing local accounts, group membership and Samba shares.</p>
+<div class="buttons"><a class="button primary" href="#demo">Try the interactive demo</a><a href="https://github.com/mfuryto/userdock/releases/latest" class="button">Latest release</a><a href="https://github.com/mfuryto/userdock" class="button">Source on GitHub</a><a href="#scenarios" class="button">See use cases</a></div></div><div class="card-visual" style="--tone:#dbe6e6"><figure class="terminal"><figcaption>UserDock administration</figcaption><pre><span>›</span> Local users and groups
+<span>›</span> Login shells and password expiry
+<span>›</span> Access checks and simulations
+<span>›</span> Optional Samba users and shares</pre></figure></div></section>
+
+<section class="demo" id="demo" data-demo="userdock" aria-labelledby="demo-heading">
+  <p class="mono eyebrow">Interactive demo</p>
+  <h2 id="demo-heading">Try UserDock with sample data</h2>
+  <p>Inspect a local account, simulate adding it to a group and review the changed access. This simulation runs in your browser and does not change real files, accounts or servers.</p>
+  <noscript><p>Enable JavaScript to try the demo, or continue to the written scenarios below.</p></noscript>
+  <div data-controls hidden>
+    <label for="demo-scenario" data-prompt>Choose a scenario</label>
+    <select id="demo-scenario"></select>
+    <div class="data-table"><table><caption></caption><thead></thead><tbody></tbody></table></div>
+    <p role="status"></p>
+    <div class="buttons"><button type="button" class="button" data-next></button><button type="button" class="button" data-reset>Reset scenario</button></div>
+  </div>
+</section>
+</div>
+<section class="product-scenarios" id="scenarios" aria-labelledby="scenario-heading" style="--product-accent:#ace5db;--product-ink:#163d36">
+  <div class="wrap product-grid">
+    <div class="product-summary">
+      <p class="mono eyebrow">Illustrative scenarios</p>
+      <h2 id="scenario-heading">See UserDock in use</h2>
+      <p>Use the terminal interface for hands-on administration and the CLI when you need an access check you can repeat.</p>
+      <ol class="product-stages" aria-label="Typical workflow"><li>Inspect access</li><li>Manage accounts</li><li>Check the result</li></ol>
+      <div class="product-snippet"><h3>Open the interactive workspace</h3><p><code>sudo userdock</code></p></div>
+    </div>
+    <div class="scenario-list"><details open>
+  <summary>Onboard a new team member</summary>
+  <div class="scenario-body"><p>A new local user needs a login shell and access through specific supplementary groups.</p><ol><li>Create the user in the terminal interface.</li><li>Set the shell, group membership and password-change requirement.</li><li>Review the resulting account and group membership.</li></ol><p><strong>What you get</strong> The user gets the account settings you intended before handoff.</p></div>
+</details><details>
+  <summary>Check access before editing a group</summary>
+  <div class="scenario-body"><p>You need to determine whether adding a member would affect access to a resource.</p><ol><li>Inspect the account and its current groups.</li><li>Use the resource access checks and simulate the proposed change.</li><li>Review the result before making an edit.</li></ol><p><strong>What you get</strong> You can evaluate a proposed change before applying it.</p></div>
+</details><details>
+  <summary>Maintain a shared Samba folder</summary>
+  <div class="scenario-body"><p>A Linux host already runs Samba and a team needs a shared workspace.</p><ol><li>Select the appropriate group and group-share setup.</li><li>Configure collaborative permissions for team members.</li><li>Review Linux and Samba account membership.</li></ol><p><strong>What you get</strong> The share can be managed alongside the associated local accounts.</p></div>
+</details></div>
+  </div>
+</section>
+<div class="wrap"><div class="detail-main"><section aria-labelledby="capabilities"><h2 id="capabilities">What you can do</h2><div class="features"><article><h3>Work from a keyboard-first interface</h3><p>Create, edit, lock and unlock local users. Manage shell choices, password expiry and supplementary group membership from the terminal.</p></article><article><h3>Understand access before changing it</h3><p>Use the CLI to check effective resource access, inspect privileged access, or simulate a proposed change.</p></article><article><h3>Administer Samba when installed</h3><p>Manage Samba logins and shares alongside local accounts. UserDock protects privileged groups and hides internal system groups by default.</p></article></div></section>
+<aside class="resources" aria-labelledby="resources"><h3 id="resources">Documentation &amp; releases</h3><ul><li><a href="https://github.com/mfuryto/userdock#install-on-debian-or-ubuntu">Install UserDock on Debian or Ubuntu</a></li><li><a href="https://github.com/mfuryto/userdock#cli">Browse the UserDock CLI and access checks</a></li><li><a href="https://github.com/mfuryto/userdock#keyboard-controls">See keyboard controls</a></li><li><a href="https://github.com/mfuryto/userdock#optional-samba-administration">Read about Samba administration</a></li><li><a href="https://github.com/mfuryto/userdock/releases">All releases</a></li></ul></aside></div>
+<section id="get-started" class="product-start" aria-labelledby="start-heading">
+  <div><h2 id="start-heading">Get started with UserDock</h2><p>Follow the installation instructions, then launch UserDock on a test host with administrator access. The keyboard guide explains how to navigate the interactive workspace.</p></div>
+  <a class="button primary" href="https://github.com/mfuryto/userdock#install-on-debian-or-ubuntu">Install on Debian or Ubuntu</a>
+</section>
+</div>
+<section class="section about"><div class="wrap"><h2>More projects</h2><div class="other"><a href="/projects/fylkren/" class="button">Fylkren</a><a href="/sortmedia/" class="button">Sortmedia</a><a href="/faultlens/" class="button">FaultLens</a><a href="/serverupdateops/" class="button">ServerUpdateOps</a></div></div></section></main>
+<footer class="footer"><div class="wrap"><span>mfuryto · Independent software development</span><a href="https://github.com/mfuryto">GitHub profile</a></div></footer>
+</body></html>
