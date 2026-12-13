@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://mfuryto.github.io/sitemap.xml
